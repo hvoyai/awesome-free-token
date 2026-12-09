@@ -2,11 +2,12 @@
 
 按领取周期整理 AI 模型 API 额度、客户端积分和开发者福利。想把额度用在自己的应用里，请先看「适用范围」：客户端内的 Token、云主机赠金和订阅内用量，不等于通用 API 余额。
 
-**资料整理：2026-11-22。** 额度保留原单位，不把积分、美元或请求次数折算成 Token。限时活动请先核对截止时间和超额处理，尤其注意是否会自动转为按量付费。
+**资料更新：2026-12-09。** 表格保留平台原始单位；未逐项实测领取。限时活动请核对截止时间、到账有效期及超额是否自动付费。详见[怎么折算、怎么核实](#怎么折算怎么核实)。
 
 ## 目录
 
 - [每日福利](#每日福利)
+- [每周福利](#每周福利)
 - [每月福利](#每月福利)
 - [新人及首次使用福利](#新人及首次使用福利)
 - [限时活动](#限时活动)
@@ -21,35 +22,43 @@
 - [付费附赠与折扣](#付费附赠与折扣)
 - [已结束或暂停受理](#已结束或暂停受理)
 - [其他版本与邀请活动](#其他版本与邀请活动)
+- [本轮待复核线索](#本轮待复核线索)
+- [怎么折算、怎么核实](#怎么折算怎么核实)
 - [参与维护](#参与维护)
 
 ## 每日福利
 
 | 平台 / 活动 | 额度与领取方式 | 适用范围 | 条件与限制 | 来源日期 | 介绍 |
 | --- | --- | --- | --- | --- | --- |
-| ACE Music | **20 积分/天**；ACE Music v1 / v1.1 Preview 每次生成扣 4 积分，通常两首 | 网页音乐生成；ACE-Step v1.5 不消耗基础积分 | 每日重置、不累积；免费档 v1 / v1.1 Preview 歌曲**不能下载、不能商用**；ACE-Step v1.5 可免费下载 MP3 并商用；共享生成队列，视频素材另扣积分 | 2026-11-18 | [定价](https://acemusic.ai/pricing/) |
+| ACE Music | 免费档 **4 首歌/天** | 网页端 ACE Music v1 / v1.1 Preview；ACE-Step v1.5 单列，不受这 4 首限制 | 免费档使用共享队列；v1 / v1.1 Preview 不能下载或商用；ACE-Step v1.5 可免费下载 MP3 并商用 | 2026-12-09 官方定价 | [定价](https://acemusic.ai/pricing/) |
 | 豆包电脑版 | 签到领 **200 额度/天**；周一翻倍；累计达 500 / 2,000 / 5,000 额度另送 200 / 500 / 1,300 | 豆包电脑版和豆包工作电脑版的非 Pro 模型与工作能力；不含视频生成、Pro 模型及开放平台 API；按当前套餐权益，赠额不提升会员档位或使用上限 | 最新桌面端「免费用豆包」入口，需账号确有活动入口；两款电脑端进度互通，**同账号只发一次**；活动赠额优先扣，每笔 **30 天**有效、先到期先消耗 | 2026-11-14 | [活动规则](https://lf3-cdn-tos.draftstatic.com/obj/ies-hotsoon-draft/incentive-campaign-rules/f7f2c423-c770-44e7-9be4-bd67a28f074e.html) · [官方介绍](https://mp.weixin.qq.com/s?__biz=MzkzMTY2MzMzMQ%3D%3D&mid=2247486879&idx=1&sn=0f55124545d18969d471854997a40521) |
 | 华为果办 OfficeAce 免费版 | 注册 300 积分；免费版每日登录 **50 积分** | 果办平台预置模型，如 GLM-5.2 | 客户端或微信小程序内使用；日赠当日有效；付费高档的 150 积分/天不适用于免费版 | 2026-11-18 | [官方说明](https://activity.huaweicloud.com/officeace.html#section-3) |
-| 秒悟 | 每日首次登录领 **2,000 积分** | 秒悟提供的语言、图像等模型 | 产品内使用；领取后 7 天有效 | 2026-11-16 | [官方说明](https://docs.meoo.com/pricing) |
+| 秒悟 | 免费档每日首次登录领 **500 积分** | 秒悟提供的语言、图像等模型 | 产品内使用；2,000 是 Max 档，不是免费档 | 2026-12-09 官方文档 | [官方说明](https://docs.meoo.com/pricing) |
 | 魔搭社区 API-Inference | 每日登录 **200 魔粒** | 仅支持 API-Inference 的开源模型，如 DeepSeek-V4.1-Flash、DeepSeek-V4.1-Flash-1017；以模型详情页推理入口为准 | 需实名、绑定阿里云账号并验证邮箱；旧资料另列绑定奖励和每日 2,000 次调用，与魔粒口径不可相加，以当前账户为准 | 2026-11-20 | [官方说明](https://www.modelscope.cn/posts/435591) |
 | 商汤小浣熊免费版 | 每天 0 点自动发放 **300 积分** | 小浣熊免费版可选的内置模型，如 DeepSeek V4.1 Flash | 网页、桌面、手机共用账户；当天有效，当天登录可延长该笔至含当天共 **7 个自然日** | 2026-11-14 | [官方说明](https://doc.xiaohuanxiong.com/zh-hans/saas-user/user_manual/office_app/points_rules.html) |
 | 腾讯 ima | 签到领 **50 算力/天**；每周连续签满 7 天另有随机奖励 | ima Copilot 内置模型，如 DeepSeek 系列 | 客户端「用量统计 → 每日登录福利」签到；产品内使用；领取后 7 天有效 | 2026-11-09 | [官方下载页](https://ima.qq.com/download) |
 | AStudio 体验版 | 登录领 **100 积分/天** | 体验版权益限时开放，可选内置模型，官方列有 Spark、DeepSeek、GLM、Kimi、MiniMax 等系列；不含第三方独立服务 | 手机号登录；Windows 10/11 64 位或 Apple 芯片 Mac；产品内使用；领取后 31 天有效；模型与部分付费接口共用积分 | 2026-11-14 | [官方说明](https://agent.xfyun.cn/studio-guide/pricing) |
-| Cloudflare Workers AI | **10,000 Neurons/天** | Qwen3.8-27B、GPT-OSS 120B/20B、Gemma 4 26B、Llama 4 Scout、BGE-M3 等；不含 Kimi K2.6/K2.7 Code、GLM-5.2/5.3/5.3 Flash、DeepSeek V4 Flash 0731/V4.1 Flash 1017/V4 Pro 0813、Inkling 2 Small | Workers 或 REST API 调用共用额度；每天 **08:00（UTC+8）**重置，不累积；**免费计划超额报错** | 2026-11-15 | [官方说明](https://developers.cloudflare.com/workers-ai/platform/pricing/) |
+| Cloudflare Workers AI | **10,000 Neurons/天** | Qwen3.8-27B、GPT-OSS 120B/20B、Gemma 4 26B、Llama 4 Scout、BGE-M3 等；不含 Kimi K2.6/K2.7 Code、GLM-5.2/5.3/5.3 Flash、DeepSeek V4 Flash 0731/V4.1 Flash 1017/V4 Pro 0813、Inkling 2 Small | Workers 或 REST API 调用共用额度；每天 **08:00（UTC+8）**重置，不累积；**免费计划超额报错** | 2026-12-09 官方定价（日额） | [官方说明](https://developers.cloudflare.com/workers-ai/platform/pricing/) |
 | MiniMax Code | 签到领 **400 积分/天**；连续第 4、7 天的单日奖励各为 **1,000**，一周 **4,000** | MiniMax Code 里平台支持的所有文本和多模态模型 | 电脑端「设置 → 用量」签到；仅 MiniMax Code 使用；到账后 30 天有效 | 2026-11-14 | [官方说明](https://agent.minimax.cn/docs/code/account/usage) |
-| Qoder CN | 每轮主动领 **100 通用 Credits** | Qoder CN 里的所有模型（通用 Credits），各功能按账号权益开放 | 限国内版 **试用期或会员有效期**；在桌面端用量面板手动领，只能用于产品内，不是 API 余额 | 2026-11-20 | [官方说明](https://docs.qoder.cn/events/100credits) |
+| Qoder CN | 每日手动领 **100 通用 Credits** | Qoder CN 里的所有模型（通用 Credits），各功能按账号权益开放 | 限国内版 **试用期或会员有效期**；在桌面端用量面板手动领，只能用于产品内，不是 API 余额 | 2026-11-20 | [官方说明](https://docs.qoder.cn/events/100credits) |
 | WorkBuddy | Buddy 加油站领 **100 积分/天** | WorkBuddy 内置模型；加入 Buddy One 后也可用于已关联的腾讯文档、ima、腾讯网盘 AI 功能 | 电脑客户端领取、产品内使用；关联 Buddy One 后可跨所列产品使用；旧记录，现行日赠资格待复核，不与体验版月赠或国际版活动合计 | 2026-11-08 | [官网](https://www.workbuddy.cn/) |
 | WPS 灵犀 | 签到领 **100 智点/天**；**连续第 7 天起 200/天** | 灵犀专业版体验版的专家 Pro、Max 模式，由灵犀按任务选择内置模型 | 仅产品内专家模式；在「设置 → 智点详情」查看每笔到期日 | 2026-11-14 | [官方说明](https://www.lingxi.cn/docs#06-credits--%E6%99%BA%E7%82%B9%E8%AF%B4%E6%98%8E) |
 | TRAE 国内版每日签到 | 免费账号签到领 **100 积分/天**（会员 200） | TRAE 里的所有内置模型，如 GLM-5.3、DeepSeek-V4-Pro 等；Seed-Evolving 只给会员用 | 国内版电脑端头像菜单签到；仅产品内使用；领取后 31 天有效 | 2026-11-20 | [官方说明](https://docs.trae.cn/ide_plans-and-billing) |
-| 华为云码道个人体验版 | 每日手动签到 **100 积分** | 码道内置模型；自接 API 另计 | 积分制个人体验版；活动至 **2026-12-31**，不含参赛奖励 | 2026-11-15 | [产品入口](https://codearts.huaweicloud.com/) · [来源清单](https://aihot.news/free-tokens) |
+| 华为云码道个人体验版 | 素材报个人体验版每日手动签到 **50 积分** | 码道内置模型；自接 API 另计 | 素材报至 **2026-12-31**；与旧清单的 100 积分不同，待以账户确认，不含参赛奖励 | 2026-12-06 素材记录 | [产品入口](https://codearts.huaweicloud.com/) · [来源清单](https://aihot.news/free-tokens) |
 | MobileClaw | 每日登录 **100 万 Token** | 仅 MobileClaw 免费体验模型，如 DeepSeek V4.1 Flash、GLM-5.3-Flash；不是 API 余额 | 仅呼和浩特资源池、电脑端、需实名；活动至 **2026-12-31** | 2026-11-19 | [来源清单](https://aihot.news/free-tokens) |
+
+## 每周福利
+
+| 平台 / 活动 | 额度与领取方式 | 条件与限制 | 来源 |
+| --- | --- | --- | --- |
+| 云知声 U Plan 免费档 | 素材列 **2,500 积分/周**，另有 **5 小时 500 积分**窗口 | 需实名；通用池用于 U2-Flash、U2-Med，放射医学、语音和 OCR 型号走专属额度；现行规则待复核 | 2026-12-03 素材记录 · [来源清单](https://aihot.news/free-tokens) |
 
 ## 每月福利
 
 | 平台 / 活动 | 额度与领取方式 | 适用范围 | 条件与限制 | 来源日期 | 介绍 |
 | --- | --- | --- | --- | --- | --- |
 | LiveKit Build 免费档 | **2.50 美元/月**；另含 **1,000 分钟 Agent 托管时长** | LiveKit Inference 的文本、STT、TTS 和实时语音模型；自带厂商 Key 的插件费用不抵扣 | 无需绑卡，需开发接入；每月 1 日刷新、不结转；推理赠金用尽停止新请求、不产生超额费用；托管分钟数不等于模型推理时长 | 2026-11-17 | [定价](https://livekit.com/pricing) |
-| Rime | **50 美元/月** | Prism 语音对话、Mist v3 / Coda v2 语音合成、Rime STT 识别等活动内模型 | 无需绑卡；18 岁以上；**仅商业用途中的评估和开发**；每月重置、不结转；来源另列 STT 各档限免至 **2026-11-19**，仍受并发限制，未注明截止时刻；用完须主动升级绑卡才能继续付费；不得上传来电录音、健康信息或他人个人数据，符合条款的输入输出可用于训练 | 2026-11-20 | [官方说明](https://www.rime.ai/pricing) |
+| Rime | **50 美元/月** | Prism 语音对话、Mist v3 / Coda v2 语音合成、Rime STT 识别等活动内模型 | 无需绑卡；18 岁以上；**仅商业用途中的评估和开发**；每月重置、不结转；旧 STT 限免记录已过期，不计入现行权益；用完须主动升级绑卡才能继续付费；不得上传来电录音、健康信息或他人个人数据，符合条款的输入输出可用于训练 | 2026-11-20 | [官方说明](https://www.rime.ai/pricing) |
 | Drex | **5 美元/月**，从注册满一个月起按注册日发放 | 所有模型：Drex 决策系列（含 Max v1.1、Max Finance、2.0）、文档理解与 Drex Search，共用账户余额 | Google、注册满 30 天的 GitHub 或验卡认证；不支持临时邮箱，同网普通邮箱及同企业域名每天获赠账号限额 3 个；下次发放时过期；与新人赠金共用余额；默认用尽即停，主动启用自动付费后超额扣费 | 2026-11-20 | [官方说明](https://console.nace.ai/docs/drex/reference/pricing) |
 | 蚂蚁百灵 | 每月 1 日发 **10 元抵扣券** | 百灵开放平台上的所有模型，按各模型实际计费金额抵扣 | 需使用新计费平台；当月有效、不结转；月中升级不补当月券，从下月发放 | 2026-11-21 | [官方说明](https://developer.ant-ling.com/zh-CN/docs/getting-started/changelog/billing-upgrade/) |
 | EdgeOne Makers | **50 万 Token/月**，账号共享 | 内置 DeepSeek V4 Pro／V4 Flash／V4.1 Flash、Kimi K2.6、MiniMax M3／M2.7、混元 Hy3／Hy3 Preview、朱雀、Jev 决策模型；自带厂商密钥的模型不使用此额度 | 仅演示、教学和技术验证，**不得用于生产环境**；聊天模型支持兼容 OpenAI / Anthropic API，Jev 使用原生 System One 决策接口；自带厂商密钥另计费 | 2026-11-16 | [官方说明](https://pages.edgeone.ai/zh/document/limits-and-quotas) |
@@ -58,7 +67,6 @@
 | ElevenLabs 免费档 | 每个订阅周期 **10,000 积分** | Eleven v4、v4 Turbo、v3 等免费档语音模型，以及转写、音效和音乐功能；不含视频生成、付费档专属声音克隆或商业授权 | 无需绑卡；周期重置、不结转；**不可商用，公开发布须署名** | 2026-11-19 | [官方说明](https://elevenlabs.io/pricing) |
 | TRAE 国内版 | 每月登录送 **500 积分** | TRAE 里的所有内置模型，如 GLM-5.3、DeepSeek-V4-Pro 等；Seed-Evolving 只给会员用 | 国内版电脑端、产品内使用；当月有效 | 2026-11-15 | [官方说明](https://www.trae.cn/pricing) |
 | WorkBuddy 体验版 | 体验版 **500 基础积分/月** | WorkBuddy 和 CodeBuddy 内置模型；加入 Buddy One 后也可用于已关联的腾讯文档、ima、腾讯网盘 AI 功能 | 电脑端、产品内使用；与 CodeBuddy 同账号共享；套餐周期结束失效、不结转；开通付费会员后不再另发体验版 500 积分 | 2026-11-14 | [官方说明](https://www.workbuddy.cn/docs/workbuddy/Pricing) |
-| 华为云码道个人体验版 | **500 积分/月** | 码道内置模型 | 与限时日签分开；月赠资格以体验版面板为准 | 2026-11-22 | [产品入口](https://codearts.huaweicloud.com/) · [来源清单](https://tokenmost.com/) |
 | MobileClaw | 每月登录 **1,000 万 Token** | 仅 MobileClaw 免费体验模型，如 DeepSeek V4.1 Flash、GLM-5.3-Flash；不是 API 余额 | 仅呼和浩特资源池、电脑端、需实名；活动至 **2026-12-31** | 2026-11-19 | [来源清单](https://aihot.news/free-tokens) |
 
 ## 新人及首次使用福利
@@ -67,10 +75,10 @@
 | --- | --- | --- | --- | --- | --- |
 | Reducto | 新 Standard 账户 **150 美元** | 所有模型，包括 r-1、r-1 mini；额外功能另计费 | 邮箱域名此前不能领取过免费额度；**上传文档用于训练**；赠额有效期及免绑卡条件未公布 | 2026-11-14 | [定价](https://reducto.ai/pricing) |
 | Telnyx 预试用账户 | 邮箱注册自动送 **25 美元 AI 额度** | Telnyx Inference 等 AI 产品共用，不是模型专享额度 | 无需绑卡、用完即停；有效期见账户剩余天数；**主动升级完整账户后，25 美元被替换为 5 美元通用额度**，不是额外加赠 | 2026-11-14 | [预试用规则](https://support.telnyx.com/en/articles/14327893-telnyx-pretrial-accounts) |
-| 超算互联网双十一新人活动 | **1 亿 Token**，每新账号一次 | 首期默认 GLM-5.3-Flash，实际以到账型号为准 | 活动期间首次注册、实名，在 SCNet 客户端「新人专享」领取，每日限量；到账后 **30 天**有效；**用完自动扣现金余额**；截至 **2026-12-31 23:59（UTC+8）**；与下列 1,000 万活动的叠加规则未确认 | 2026-11-14 | [活动说明](https://www.scnet.cn/home/subject/double11/index.html) |
+| 国家超算互联网年终新人礼 | **1 亿 Token**，每新账号一次 | 首期默认 GLM-5.3-Flash，实际以到账型号为准 | 活动期间首次注册、实名，在 SCNet 客户端「新人专享」领取，每日限量；到账后 **30 天**有效；**用完自动扣现金余额**；截至 **2026-12-31 23:59（UTC+8）**；与下列 1,000 万活动的叠加规则未确认 | 2026-12-09 官方活动页 | [活动说明](https://www.scnet.cn/home/subject/double11/index.html) |
 | Drex | **5 美元**，每人一次 | 所有模型：Drex 决策系列（含 Max v1.1、Max Finance、2.0）、文档理解与 Drex Search，共用账户余额 | Google、满 30 天的 GitHub 或验卡认证，可免绑卡；不支持临时邮箱，同网普通邮箱及同企业域名每天获赠账号限额 3 个；注册后 3 个月有效；默认余额不足即停，主动启用自动付费后超额扣费 | 2026-11-19 | [官方说明](https://console.nace.ai/docs/drex/reference/pricing) |
 | Zed | **14 天 Pro 试用 + 5 美元 GPT-6 Luna 用量** | GPT-6 Luna；试用期不含其他托管模型 | 无需绑卡；电脑端、产品内使用；到期自动转免费版；不含通用 API；与 Delta 共用试用额度 | 2026-11-17 | [官方说明](https://zed.dev/docs/account/plans-and-pricing) |
-| 百度千帆 | 实名送 **20 元代金券** | 千帆全平台 | 首次注册千帆、需实名；券发放后 1 个月有效；领取至 **2026-11-30** | 2026-11-19 | [官方说明](https://cloud.baidu.com/campaign/event/bigevent/index.html) |
+| 百度千帆 | 实名送 **20 元代金券** | 千帆全平台 | 首次注册千帆、需实名；券发放后 1 个月有效；旧活动领取至 **2026-11-30**；新素材仍列此券，是否续期未确认 | 2026-11-19 | [官方说明](https://cloud.baidu.com/campaign/event/bigevent/index.html) |
 | 蚂蚁百灵 | 新人 **20 元消费券**；历史计费账户升级可领一次 **20 元券** | 升级券适用于全部模型；新人券范围见控制台 | 升级券到账后 60 天有效，不可提现或转让；新人券期限及范围见控制台 | 2026-11-09 | [官方说明](https://developer.ant-ling.com/zh-CN/docs/getting-started/changelog/billing-upgrade/) |
 | 硅基流动实名认证礼 | 实名认证后手动领 **16 元通用代金券**，已认证老用户也可领 | 平台上的所有模型，含 Pro 模型和高速模型；API、批量推理、微调都能用 | 活动中心「认证专享礼」手动领取；重复认证不再发奖；领取后 **180 天**有效；活动至 **2026-12-31** | 2026-11-21 | [官方说明](https://www.siliconflow.cn/news/od7wj9rr23p95uhihmhrombp) |
 | Qoder CN | **300 Credits + 14 天 Pro 试用** | Qoder CN 内置模型 | 新人、电脑端领取；可用于 CN 客户端、插件、QoderWork 和 CLI，不能当 API；高级模型限 14 天试用期 | 2026-11-21 | [官方说明](https://docs.qoder.cn/product-overview/billing-description) |
@@ -80,11 +88,11 @@
 | 腾讯云 TokenHub | 语言模型、多模态理解模型标注 **100 万 Token**；视觉生成另有额度 | 指定语言、多模态理解模型；视觉生成另有额度 | 需实名；模型广场领取或支持模型首次调用自动领；每主账号每模型一次，领取后 **1 年**有效；官方另写「所有模型共享额度」，与按模型领取的表述冲突；活动至 **2026-12-31**；免费额度仅抵同名默认推理服务，自建推理服务独立计费；未开后付费用完即停 | 2026-11-13 | [官方说明](https://cloud.tencent.com/document/product/1823/130053) |
 | 火山方舟 | 指定文本模型**各 50 万 Token** | 新来源列 Doubao-Seed-2.1-pro、Doubao-Seed-2.1-turbo、Doubao-Seed-Evolving、Doubao-Seed-Character，实际型号及赠额以控制台为准；仅用于按 Token 后付费的在线推理，不含图像、视频生成的其他额度 | 注册即可领，无需先实名；模型各自计量、主账号内共享；不含批量推理、插件、知识库、缓存存储；免费额度耗尽调用失败，付费续用须实名并开通模型 | 2026-11-14 | [官方说明](https://docs.volcengine.com/docs/ark/free-inference-quota) |
 | 豆包电脑版 | 下载登录后通过弹窗领 **30 天体验** | 豆包电脑版和豆包工作电脑版里的非 Pro 模型与工作能力，如豆包 2.1 Turbo；不含视频生成、Pro 模型和开放平台 API | 新人、电脑端、产品内使用；领取后 30 天；不等同线上标准套餐 | 2026-11-21 | [官方说明](https://mp.weixin.qq.com/s?__biz=MzkzMTY2MzMzMQ%3D%3D&mid=2247486879&idx=1&sn=0f55124545d18969d471854997a40521) |
-| 秒悟 | 免费版新人首月 **5,000 积分** | 秒悟提供的语言、图像等模型 | 新用户、产品内使用；首月有效 | 2026-11-15 | [官方说明](https://docs.meoo.com/pricing) |
+| 秒悟 | 免费版新人首月 **5,000 积分** | 秒悟提供的语言、图像等模型 | 新用户、产品内使用；首月有效 | 2026-12-09 官方文档 | [官方说明](https://docs.meoo.com/pricing) |
 | AStudio | 下载登录领 **1,000 积分**，无需会员 | 体验版可选的内置模型，官方列有 Spark、DeepSeek、GLM、Kimi、MiniMax 等系列；不含第三方独立服务 | 手机号登录；Windows 10/11 64 位或 Apple 芯片 Mac；仅产品内；领取后 **3 个月**有效；模型与部分付费接口共用积分 | 2026-11-09 | [官方说明](https://agent.xfyun.cn/studio-guide/pricing) |
 | TRAE 国内版 | 免费账号注册送 **1,500 积分** | TRAE 里的所有内置模型，如 GLM-5.3、DeepSeek-V4-Pro 等；Seed-Evolving 只给会员用 | 新注册国内版、电脑端、产品内使用；领取后 **31 天**有效 | 2026-11-20 | [官方说明](https://docs.trae.cn/ide_plans-and-billing) |
 | WorkBuddy 关联 Buddy One | 加入并关联产品账号领 **100 积分**，无需 VIP | WorkBuddy 的所有内置模型，以及已关联的腾讯文档、ima、腾讯网盘 AI 功能；自定义模型由第三方另行计费 | 电脑端关联、产品内使用；**暂不支持解绑**；奖励到期日见到账详情 | 2026-11-14 | [官方说明](https://www.workbuddy.cn/buddyone/) |
-| ZCode | 首次使用起 **5 天**，每天 GLM-5.3 **300 万** + GLM-5.3-Flash **500 万 Token** | GLM-5.3、GLM-5.3-Flash | 新用户连接 BigModel 账号；电脑端、仅 ZCode；**两模型独立分额、每天刷新**；体验结束失效 | 2026-11-21 | [官方说明](https://zcode.z.ai/cn/docs/configuration) |
+| ZCode Start Plan | **5 天**体验，GLM-5.4 **300 万/天**、GLM-5.3-Flash **500 万/天** | 仅 ZCode 内的对应模型 | 登录后在 Start Plan 面板查看资格和实际配额；两模型各有日限额，期满即失效，不是 API 余额 | 2026-12-09 官方文档 | [官方说明](https://zcode.z.ai/cn/docs/configuration) |
 | MobileClaw | 新人实名领 **2,500 万 Token** | 仅 MobileClaw 免费体验模型，如 DeepSeek V4.1 Flash、GLM-5.3-Flash；不是 API 余额 | 仅呼和浩特资源池、电脑端、需实名；活动至 **2026-12-31** | 2026-11-16 | [来源清单](https://aihot.news/free-tokens) |
 | VModel | 新用户 **10 美元** | 图像、视频和文本模型，包括 Talking Photo Turbo | 免绑卡；余额不足即停 | 2026-11-20 | [来源清单](https://aihot.news/free-tokens) |
 | UCloud 星图 | 新客领 **25 元算力金** | 星图平台模型；具体抵扣范围看兑换页 | 需实名，名额有限 | 2026-11-22 | [来源清单](https://aihot.news/free-tokens) |
@@ -93,16 +101,11 @@
 
 | 平台 / 活动 | 额度与领取方式 | 适用范围 | 条件与限制 | 来源日期 | 介绍 |
 | --- | --- | --- | --- | --- | --- |
+| 天翼 AI 开放平台 | **10 亿 Token 资源包券**；领券后 **10 日内**在电脑端控制台「开通管理」0 元核销 | 仅 `Xing4.1-Preview` API | 主账号限领一次；来源列领券截止 **2026-12-15**，未给截止时刻；使用有效期另看核销页，领券不等于到账 | 2026-12-08 来源记录，账户未实测 | [领券入口](https://console.teleai.com.cn/model-service-web/coupon) · [来源记录](https://tokenmost.com/platform/%E5%A4%A9%E7%BF%BC-ai.html#deal-teleai-xing41-preview-1b) |
 | 智谱 AutoClaw 2.2.0 升级礼 | 升级并登录领 **5,000 积分** | 国内版内置 GLM 模型与 Auto 模式；自接 API 另计费 | 国内版、实名、电脑端，升级至 2.2.0 后登录自动到账；**到账后 7 天**有效；未公布领取截止，与每周福利的叠加规则未确认 | 2026-11-20 | [升级公告](https://autoclaw.zhipuai.cn/blog/news/autoclaw-2-2-0-upgrade-data-migration/) |
-| Devin Desktop / CLI | SWE-2 Flash Medium 限时免费，免费档仅少量 Agent 额度，数额见账户 | 仅 Desktop / CLI 的指定模型；High / Max 需付费，不含云端会话和其他模型 | 来源记录至 **2026-12-05 02:00（UTC+8）**，实际结束时间以客户端为准；免费期后收费 | 2026-11-19 | [模型规则](https://docs.devin.ai/desktop/models) |
-| ZCode 周末包 | 已领取账号实测 **5 亿 GLM-5.3-Flash Token** | 仅 ZCode 客户端，不是 BigModel API 余额 | 已领礼包于 **2026-11-23 09:00（北京时间）**到期；尚未确认新账号能否继续领取 | 2026-11-22 | [来源记录](https://tokenmost.com/) · [活动入口](https://bigmodel.cn/activity/glm-coding-1024) |
-| 智谱 AutoClaw 国内版每周福利 | 登录领 **1 亿 Tokens（10,000 积分）**，每账号一次 | AutoClaw 产品内使用，不是通用 API 余额；具体模型扣费规则见客户端 | 国内版实名账号；**2026-11-16 00:00 至 2026-11-22 23:59（北京时间）**登录领取，奖励同一时刻失效；自接模型费用不抵扣 | 2026-11-21 | [官方说明](https://autoclaw.zhipuai.cn/blog/news/M11W3/) |
-| 微信小程序云开发 | **10 亿 Token + 10 万张生图**；未有环境者另赠 6 个月个人版环境 | hy4、hy4-preview、hy3、deepseek-v4.1-flash、deepseek-v4.1-flash-1017；生图用 hy-image-v3.5-preview、HY-Image-3.0-Plus-4090-Tob-v1.0、HY-Image-v3.0-I2I-ToB-v1.0.1 | 需实名及小程序账号，在公众平台报名，每账号一次；仅小程序、云开发服务端和控制台消耗；资源包申请成功后 **6 个月**有效；**Token 用完扣资源点套餐，非资源点套餐调用失败；生图用完停止**；报名截至 **2026-12-31 23:59（UTC+8）**；所列旧 3.0 生图模型于 **2026-12-01 00:00**、hy4-preview 于 **2026-12-07 00:00**下线，需手动适配（下线公告未注明时区） | 2026-11-15 | [官方说明](https://docs.cloudbase.net/ai/ai-inspire-plan) |
+| 微信小程序云开发 | **10 亿 Token + 10 万张生图**；未有环境者另赠 6 个月个人版环境 | hy4-flash、hy4、hy3、DeepSeek V4.1 Flash／1017；生图以 hy-image-v3.5-preview 为准 | 需实名及小程序账号，在公众平台报名，每账号一次；仅小程序、云开发服务端和控制台消耗；资源包申请成功后 **6 个月**有效；**Token 用完扣资源点套餐，非资源点套餐调用失败；生图用完停止**；报名截至 **2026-12-31 23:59（UTC+8）**；所列旧 3.0 生图模型于 **2026-12-01 00:00**、hy4-preview 于 **2026-12-07 00:00**下线，素材另报 hy3 将于 **2026-12-30 00:00** 下线，切换前查看模型公告 | 2026-12-06 素材记录 | [官方说明](https://docs.cloudbase.net/ai/ai-inspire-plan) |
 | StepAudio 3 预览模型 | 四款 StepAudio 3 preview 模型限时免费 | stepaudio-3-realtime-preview、stepaudio-3-chat-preview、stepaudio-3-gen-preview、stepaudio-3-music-preview；不含 TTS、独立 ASR、音色复刻与音色设计 | 需实名。旧定价记录写预览版于 **2026-11-17 12:00** 下线；11 月 22 日清单仍显示「还剩 1 天」。**延期未确认**，调用前查看当前型号价格；TTS、独立 ASR 和音色服务另收费 | 2026-11-21 | [官方说明](https://platform.stepfun.com/docs/zh/guides/pricing/details) · [活动线索](https://aihot.news/free-tokens) |
-| 华为码道 Skill 创新赛 | 报名 **2,000 积分**；参赛后每日签到 **1,000 积分** | 码道内置模型；自接 API 费用另计 | 需报名、具备应用开发能力并使用积分制套餐；报名至 **2026-11-29**，活动至 **2026-12-05**；不视为普通体验版日赠 | 2026-11-20 | [产品入口](https://codearts.huaweicloud.com/) · [来源清单](https://aihot.news/free-tokens) |
-| WorkBuddy Hy4 flash | 指定模型每日限量免费 | 仅桌面端 WorkBuddy 内的 Hy4 flash，不含腾讯云 TokenHub API | 至 **2026-11-30**；**免费量用尽后扣积分**，不同于此前 Hy4 活动 | 2026-11-18 | [产品入口](https://www.workbuddy.cn/) · [来源清单](https://aihot.news/free-tokens) |
-| fal Seedance 2.5 周末体验 | 最多免费生成 **5 段视频**，每段 10 秒 | 仅 fal 网页 Playground、Sandbox 或 fal Agent；文生、图生及参考生视频 | 账号注册未满 7 天；11 月 22 日清单显示剩 1 天，精确截止看活动页 | 2026-11-22 | [Sandbox](https://fal.ai/sandbox) · [来源清单](https://aihot.news/free-tokens) |
-| Nous Portal | Qwen4-Max 免费版限时使用 | 仅产品内 `qwen/qwen4-max:free` | 免费档限速；11 月 22 日清单显示剩 1 天，未注明截止时刻 | 2026-11-20 | [来源清单](https://aihot.news/free-tokens) |
+| WorkBuddy Hy4 flash | 指定模型每日限量免费 | 仅桌面端 WorkBuddy 内的 Hy4 flash，不含腾讯云 TokenHub API | 素材报续至 **2026-12-31**，延期未直核；**免费量用尽后扣积分**，图片和视频也扣积分 | 2026-12-03 素材记录 | [产品入口](https://www.workbuddy.cn/) · [来源清单](https://aihot.news/free-tokens) |
 | 智谱 GLM Coding Plan | **7 天体验卡**（2,000 积分） | GLM-5.3、GLM-5.3-Flash；限套餐内使用 | 限从未订阅用户，每人一次 | 2026-11-22 | [产品入口](https://bigmodel.cn/) · [来源清单](https://aihot.news/free-tokens) |
 
 ## 学生福利
@@ -119,11 +122,11 @@
 | MiniCPM-OCR | 免费文档解析 API，次数与速率见平台 | MiniCPM-OCR 1.0 图片 / PDF 解析、MiniCPM-OCR Jev 识别质量评分 | 手机号验证后在面壁国内开放平台创建 API Key；未公布固定额度及截止日期 | 2026-11-20 | [官方 API 说明](https://github.com/OpenBMB/MiniCPM-OCR/blob/main/README_zh.md#api) |
 | Command Code Glyph Cluster | 隐形预览期请求**不消耗 credits** | Command Code 用户的 Glyph Cluster 请求 | 仅预览期间免费，未公布固定额度与结束日期，不是永久免费承诺 | 2026-11-12 | [定价](https://commandcode.ai/pricing) |
 | 商汤日日新 Token Plan 公测 | 通用池：滚动 **5 小时 12 万、每周 120 万积分**；Flash-Lite 专属池：滚动 **5 小时 6 万、每周 60 万** | 所有 Token Plan 模型，包括 SenseNova 6.8 Flash / Flash Lite、U1.5 Lite / Fast、DeepSeek V4 / V4.1 Flash、GLM-5.2 / 5.3、Kimi K3；Flash-Lite 专属池仅用于 Flash-Lite | 手机号验证后创建 API Key；滚动窗口双限额；Flash-Lite 专属池用完可扣通用池；支持 OpenAI / Anthropic / Responses 兼容接口；公测调整提前通知 | 2026-11-09 | [官方说明](https://platform.sensenova.cn/docs#points) |
-| OpenCode 指定免费模型 | 指定模型限时免费，未公布统一额度和截止日期 | 清单列 Hy4 flash、LongCat 2.5、DeepSeek V4.1 Flash、MiMo-V2.6-Flash、Inkling 2 Small、Iceman、Flint 40B、Big Pickle 及 Nemotron 3.5 Lightning / Super VL 的免费版本；GLM Free 已下线。仅 OpenCode 内使用 | 仅 OpenCode 内使用，免费聊天模型无需账号；LongCat 2.5 每天 **100 次**，自 **2026-11-09 起限免两周**，托管于中国；Iceman、MiMo、Inkling、Flint 数据可用于改进或训练，Flint 保留 30 天；Nemotron **仅测试评估、不得生产使用，不得提交个人或机密数据**，使用记录用于安全及产品改进；Inkling 2 Small 不向欧盟、冰岛、列支敦士登、挪威、古巴、伊朗、朝鲜、俄罗斯、乌克兰、委内瑞拉开放；Crouton Alpha、Beam 不向中国大陆及港澳等地区开放 | 2026-11-20 | [官方说明](https://opencode.ai/docs/console/models/) |
+| OpenCode 指定免费模型 | 指定模型限时免费，不列固定总数或统一额度 | 以官方实时目录为准，如 DeepSeek V4.1 Flash Free、Iceman、Flint 40B、Seaglass Alpha、MiMo-V2.6-Flash；免费聊天模型限 OpenCode 使用 | 各模型数据条款不同，部分请求可用于训练；Nemotron 3.5 免费端点仅供测试，不要提交个人或机密数据 | 2026-12-09 官方文档 | [模型目录及数据条款](https://opencode.ai/docs/console/models/) |
 | SoMark OXR | 无需注册或密钥的免费文档解析 API | 仅 OXR-1.0 文档解析模型，不含 SoMark 其他服务 | PDF / 文档图片解析为 Markdown 或 JSON；国内入口 free-oxr.somark.cn；请求排队，不保证稳定性，**不建议用于生产**；开放至服务器承载上限，未公布固定用量及结束日期 | 2026-11-16 | [官方说明](https://somark.cn/oxr) |
 | 硅基流动免费模型 | 指定免费模型 API，调用费用为 **0** | 定价页标免费的模型：PaddleOCR-VL-1.5、BGE 向量与重排系列、Kolors、SenseVoiceSmall、XingChenASR V3.2 / V3.2-Ultra、Diarize-V3.0、XingChenGSR V1.0、Hunyuan-MT-7B、Xing4.0-29B；不含 Xing-Audio4.0-ASR-Preview、Pro 版本及其他收费模型 | 需实名；按模型固定速率限制 | 2026-11-21 | [官方说明](https://www.siliconflow.cn/pricing) |
 | Agnes AI | 指定模型 API 限免 | 文本 Agnes 2.5 Flash / 3.0 Flash、Image 2.0 / 2.1 / 2.5 Flash、Video 2.5 Flash | 仅免费密钥；不含付费订阅、Pro 型号或普通 Video 2.5 | 2026-11-18 | [来源清单](https://aihot.news/free-tokens) |
-| 七牛云 Nemotron | 指定免费版模型调用 | 仅 Nemotron 3 Ultra 550B A55B 免费版 | 限速及持续时间以模型入口为准，不与 Conatus 日赠合计 | 2026-11-20 | [平台入口](https://www.qiniu.com/) · [来源清单](https://aihot.news/free-tokens) |
+| 七牛云 Nemotron | 素材报指定免费版模型调用 | 仅 Nemotron 3 Ultra 550B A55B 免费版 | 需实名；限速及持续时间待复核，不与 Conatus 日额度合计 | 2026-12-08 素材记录 | [平台入口](https://www.qiniu.com/) · [来源清单](https://aihot.news/free-tokens) |
 
 ## API 与模型平台
 
@@ -133,13 +136,12 @@
 | AIHubMix | 部分模型 **0 美元**，无需信用卡 | 选择定价页标为免费的型号；免费目录随平台更新。 | [定价](https://aihubmix.com/pricing) |
 | Groq | 免费 API 档；来源列 `openai/gpt-oss-120b`、`qwen3.8-27b` 示例为 **30 RPM、1,000 请求/天、8K TPM** | 限额按模型与账号设置，控制台 Limits 显示本账号数值。 | [规则](https://console.groq.com/docs/rate-limits) · [攻略](https://tokenmost.com/guides/free-tier-survival.md) |
 | FiimeOPC | 红包总池 **1 万亿 Token** 分为 1 万份，单个最高 **1 亿 Token**；每日审核任务合计最多 **5,000 万**；邀请奖励 **1 亿/人** | 无需绑卡；单账号日耗上限 **5 亿**、最多 **5 个 Key**。任务包括发帖 1,000 万、项目 2,000 万、AI 创意 2,000 万；来源记录 2026-11-08 起限供排队、上游模型不公示。红包结束时间仅写 11 月下旬。 | [介绍](https://mp.weixin.qq.com/s/0Gm7HHY6GEUrr6Y48QZh3w) · [官网](https://opc.fiime.cn/) |
-| 七牛云 Conatus | 实名用户 **1 亿 Token/天**；单笔到账充值 **大于 100 元**后 **10 亿/天** | 仅 `qiniu/conatus-free` 匿名融合模型；同账号所有 Key 共用，输入、输出及缓存输入均计量。北京时间 00:00 重置、不结转；用尽即停、不扣余额；截至 **2026-11-30 23:59（北京时间）**。 | [活动规则](https://qiniu.com/ai/free-models/conatus-2026) |
+| 七牛云 Conatus | 免充值实名档 **1 亿 Token/天**；单笔到账充值 **大于 100 元**后才升至 **10 亿/天** | 仅 `qiniu/conatus-free`；需登录、实名且未受风控。同账号所有 Key 共用，输入、输出及缓存输入计量；北京时间 00:00 重置、不结转。用尽即停、不扣余额；活动截至 **2026-12-31 23:59（北京时间）**，到期停止调用，不转付费。2026-12-09 查阅官方规则。 | [活动规则](https://www.qiniu.com/ai/free-models/conatus-2026) |
 | 小米 MiMo | 首次实名 **5 元赠金**；好友绑定邀请码后双方各 **10 元赠金** | 注册赠金与邀请注册激励限中国大陆账号；被邀者须注册 **3 天内**绑定，注册激励前 **30 次**有效；赠金到账后 **40 天**有效，仅抵 API，不抵 Token Plan、不可提现。 | [新客规则](https://mimo.mi.com/docs/zh-CN/quick-start/promotions/new%20user) · [邀请规则](https://mimo.mi.com/docs/zh-CN/quick-start/promotions/refer) |
-| Mistral La Plateforme | Experiment 免费 API 档，月度用量限额在控制台 Limits 查看 | 创建免费档 API Key；模型范围与月度配额见控制台。 | [规则](https://docs.mistral.ai/admin/billing-usage/usage-limits) · [攻略](https://tokenmost.com/guides/free-tier-survival.md) |
+| Mistral Studio / Vibe | 免费档可体验产品内用量，月上限见工作区 | 不再把旧 Experiment 档当作通用免费 API；API 需启用预付按量计费或使用含 API 用量的套餐。 | [官方用量规则](https://docs.mistral.ai/admin/billing-usage/usage-limits) |
 | Cohere Trial Key | **1,000 次 API 调用/月**；Chat 表列各模型 **20 请求/分钟** | 限评估、非生产用途；官方表明确包括 **Command A+**、Command A、Command R/R+ 等。Rerank 为 10 请求/分钟，Embed 为 2,000 输入/分钟，不与 Chat 限速混用。 | [规则](https://docs.cohere.com/docs/rate-limits) |
 | Cerebras | 创建账号获一次性 **5 美元 Free Trial credits** | 一次性试用金；来源对绑卡要求有冲突，30 天有效期尚无官方确认。 | [试用介绍](https://www.cerebras.ai/inference) |
-| 讯飞星辰 MaaS 1024 | 每人一次 **10 亿 Token**，用于 **Spark-X2.6** | 手机号注册、实名，在首页活动创建 Key 领取；领取攻略标注到账后 31 天有效；**不想付费须先取消勾选「用尽自动转按量计费」再确认**。来源列截止 **2026-11-24 00:00（北京时间）**，领取前核对弹窗。 | [领取攻略](https://tokenmost.com/guides/xunfei-10yi.md) · [官网](https://maas.xfyun.cn) |
-| 电信新疆 AI Store | 注册送 **200 积分券** | 在“我的券码/券包”领取并兑换积分，再创建服务组与 API Key；不同模型兑换率不同；活动截至 2026-11-30 23:59。 | [活动入口](https://ai.xj.189.cn/activities) |
+| 讯飞星辰 MaaS 注册礼 | 新用户 **10 亿 Token**，用于 **Spark X2.6** | 官方公开页仍列「注册即享」，按每新账号一份记录；库存、资格、领取截止及到账有效期以登录后的控制台为准。用尽可能转按量，领取时先检查自动付费设置。旧 1024 活动不重复计入。2026-12-09 查阅官方活动页。 | [注册礼](https://www.xfyun.cn/activities/promotion) · [MaaS](https://maas.xfyun.cn/) |
 | 天翼云息壤 | 新用户一次 **2,500 万 Token** | 注册后进入息壤控制台“模型广场”领取；TokenMost 列有 DeepSeek、GLM 等模型，未提供资源包有效期。 | [官网](https://www.ctyun.cn) |
 | OhMyGPT | 部分模型 **0 美元**（来源示例 `GLM-4.7-Flash`） | 免费型号见定价页；来源另列推荐计划双方各 **20 美元**，实际发放条件待官方确认。 | [定价](https://www.ohmygpt.com/pricing) |
 | Kimi 开放平台 | 国内手机号新用户实名后 **15 元代金券**，到账起 **3 个月**有效 | 券优先于现金扣减，余额归零后请求返回 403。可用模型存在官方冲突：帮助中心排除 K3；账号与财务文档允许 K3/K3.1 Pro、排除 Highspeed。 | [新人规则](https://www.kimi.com/help/kimi-api/api-free-trial) · [账号与财务](https://platform.kimi.com/docs/guide/account-and-payments) |
@@ -183,7 +185,7 @@
 | Perplexity Comet | 浏览器免费开放。 | 不含 Perplexity Pro；邀请赠会员与现金奖励的当前状态未确认。 | [产品介绍](https://www.perplexity.ai/comet) |
 | 阶跃星辰 Flash Plus | 注册、登录、首次调用和邀请任务可领 Flash Plus 试用。 | 来源的“最高 75 天”与任务合计 105 天冲突，总上限与任务互斥规则未明确。 | [官网](https://www.stepfun.com) |
 | Cline | 个人开源扩展免费，可用自己的 API Key 或 Cline 模型服务。 | 工具免费不含固定推理额度；模型费用由提供方决定。付费 ClinePass 另列。 | [官网](https://cline.bot/) |
-| MonkeyCode | 来源列新用户注册赠 **5,000 初始积分**；私有化注册送 200 元算力属另一活动线索。 | 日额度有 1,000 万与 3,000 万 Token 两种口径，当前数额未确认；自部署模型与基础设施另计费。 | [官网](https://monkeycode-ai.com) |
+| MonkeyCode | 素材称新用户注册赠 **5,000 初始积分**；基础档自动日赠已取消 | 手动签到 **100 积分/天**另有 11 月 28 日素材记录，与自动赠额不是一回事；是否仍开放、能否叠加待核实。仅产品内使用。 | [官网](https://monkeycode-ai.com) · [来源记录](https://tokenmost.com/) |
 | FastGPT | 免费档 **100 AI Credits、10 Agents、3 个知识库、30 QPM**。 | 100 Credits 的刷新周期未注明；自部署模型与算力另计费。 | [定价与规则](https://fastgpt.io/price) |
 | CodeGeeX | 个人版免费补全、注释、翻译和问答。 | 来源未提供具体模型与限速。 | [官网](https://codegeex.cn) |
 | GitHub Copilot Free | **2,000 次代码补全/月**，另有未在套餐页量化的 AI Credits。 | 仅自动模型选择；面向未通过组织或企业获得 Copilot 的个人开发者。 | [套餐规则](https://docs.github.com/en/copilot/get-started/plans-for-github-copilot) |
@@ -195,7 +197,7 @@
 | Dify | 可自部署；云端 Sandbox 免费档含 **200 消息积分**。 | 不按 200 次统一模型调用计算；自带 API Key 的用量由模型提供方计费。 | [定价](https://dify.ai/pricing) |
 | free-pi | 首次 **5,000 积分**；免费模型另有动态日限额。 | GitHub 账号须满 30 天，首次积分不能重复领；仅客户端使用。 | [来源记录](https://tokenmost.com/) |
 | Fitten Code | 个人版免费，提供代码补全。 | 未公布统一 Token 额度；不作为免费模型 API 余额。 | [官网](https://code.fittentech.com/) |
-| Devin Desktop（原 Windsurf） | Free 档含轻量 Agent 配额、无限 Tab 补全与行内编辑。 | 免费模型选择受限；SWE-2 Flash Medium 限时权益见「限时活动」。 | [模型说明](https://docs.devin.ai/desktop/models) |
+| Devin Desktop（原 Windsurf） | Free 档含轻量 Agent 配额、无限 Tab 补全与行内编辑。 | 免费模型选择受限；旧 SWE-2 Flash Medium 活动已归档。 | [模型说明](https://docs.devin.ai/desktop/models) |
 | FreeLLMAPI | 本地模型路由工具；来源记录通过 OVH、Kilo、NVIDIA 共完成 5 次调用。 | 这是来源的测试结果，不是每账号获赠 5 次；实际可用性和限额取决于上游。 | [来源记录](https://tokenmost.com/) |
 
 ## 学生与开源维护者计划
@@ -293,6 +295,13 @@
 | 腾讯元器 | 官方公告：**2026-11-09 停止服务**。 | 旧免费月度 API 权益随服务停止，不再列为当前福利。 | [停服公告](https://yuanqi.tencent.com/cl/service-discontinuation) |
 | SCNet 核心节点邀测 | 旧活动为 **2026-02-05 至 2026-04-30**，页面标注名额已满。 | 100 卡时、500G 存储及 1,000 万 Token 为该历史活动资源。 | [旧活动及结束状态](https://www.scnet.cn/ycjh/index.html) |
 | Anthropic 初创计划 | 当前官方页面说明本期已满，**暂不接受新申请**；现有成员权益继续。 | 旧 1,000 美元 + Team 一年礼包不再列为当前申请权益；合作 VC 渠道另有资格。 | [当前项目状态](https://www.anthropic.com/startups) |
+| Devin Desktop / CLI | SWE-2 Flash Medium 限时免费，免费档仅少量 Agent 额度，数额见账户 | 旧活动截至 2026-12-05 02:00（UTC+8）；不计入现行福利。 | [模型规则](https://docs.devin.ai/desktop/models) |
+| ZCode 周末包 | 已领取账号实测 **5 亿 GLM-5.3-Flash Token** | 旧包于 2026-11-23 09:00（北京时间）到期；不计入现行福利。 | [来源记录](https://tokenmost.com/) · [活动入口](https://bigmodel.cn/activity/glm-coding-1024) |
+| 智谱 AutoClaw 国内版每周福利 | 登录领 **1 亿 Tokens（10,000 积分）**，每账号一次 | 该期奖励于 2026-11-22 23:59（北京时间）结束；不计入现行福利。 | [官方说明](https://autoclaw.zhipuai.cn/blog/news/M11W3/) |
+| 华为码道 Skill 创新赛 | 报名 **2,000 积分**；参赛后每日签到 **1,000 积分** | 旧赛程截至 2026-12-05；不计入现行福利。 | [产品入口](https://codearts.huaweicloud.com/) · [来源清单](https://aihot.news/free-tokens) |
+| fal Seedance 2.5 周末体验 | 最多免费生成 **5 段视频**，每段 10 秒 | 11 月 22 日记录称剩 1 天，当前不视为可领；不计入现行福利。 | [Sandbox](https://fal.ai/sandbox) · [来源清单](https://aihot.news/free-tokens) |
+| Nous Portal | Qwen4-Max 免费版限时使用 | 11 月 Qwen4-Max 旧活动，当前不视为可领；不计入现行福利。 | [来源清单](https://aihot.news/free-tokens) |
+| 电信新疆 AI Store | 注册送 **200 积分券** | 旧活动截至 2026-11-30 23:59；不计入现行福利。 | [活动入口](https://ai.xj.189.cn/activities) |
 
 ## 其他版本与邀请活动
 
@@ -308,6 +317,37 @@
 | 华为码道其他赠送计划 | 历史资料列每日 1,000 万 Token、新人或学生 4,000 积分。 | 新人基础 4,000 积分见邀请活动；旧日赠与学生计划的现行规则未确认。 | [官方更新日志](https://codearts.huaweicloud.com/changelog.html) |
 | WorkBuddy 国内版旧试用 / 教师版 | 历史资料列公测 5,000 Credits、绑卡 7 天 Pro 试用加 500 积分；教师版 2,000 积分/月、持续 12 个月。 | 不作为现行日赠或月赠；绑卡试用涉及自动续费，教师版当前申请状态未确认。 | [官方产品页](https://cloud.tencent.com/product/workbuddy) |
 | 通义灵码 / Qoder CN 历史口径 | 当前官方文档为 Qoder CN 系列，涵盖原通义灵码等产品。 | 历史不限量模型权益不再沿用；认证月赠 100 Credits 与 Pro Trial 加领活动尚缺现行规则。 | [当前产品文档](https://help.aliyun.com/zh/lingma/) |
+
+## 本轮待复核线索
+
+以下来自 2026-12-09 汇总的素材。入口或第三方转述不等于当前官方规则；未实测领取，不计入已核实额度。凡只给「还剩 N 天」而没有可引用的截止日期，不从倒计时倒推正式期限。
+
+| 周期 / 类型 | 平台与原始权益 | 优先核对 |
+| --- | --- | --- |
+| 每日 API | [100milionseek](https://100milionseek.top/signup)：**1 亿 DeepSeek V4.1 Flash Token/天**；[Vikasit Nova](https://vikasit.ai/inference)：**200 万 Token/天**；Experiential Labs：验卡后 **100 万 Token/天**；Regolo.ai：新户试用 30 天、**100 万 Token/天**；DreamPrompting：滚动 24 小时 **50 万 Token、5,000 次请求**；Free.ai：验证邮箱后 **3 万 Token/天** | 实际模型 ID、重置时区、滚动窗口、网页与 API 是否共池、超额是否收费；验卡的 1 美元是否退还 |
+| 每日／周期性客户端 | QuWork：注册 **1,000 积分**、签到 **100/天**；海绵音乐：登录 **100 积分/天**；扣子：免费档限时登录 **120 积分/天**；Agenta：注册 **500 积分**、每月最多 10 天可获 **75 积分/天**；PhanthyWork：签到 **300 积分/天**、免费套餐另列 **3,000 积分/30 天** | 领取入口、资格与有效期；PhanthyWork 两笔是否叠加，扣子当前活动是否已结束 |
+| 创作／本地工具 | EKHOS AI：Windows 本地转写 **1 次/天、最长 30 分钟**；Suno Free：**50 创作积分/天**，限个人非商用；Manus：注册 **1,000 Agent 积分**、每日刷新为 **300**；Runway：一次 **125 生成积分**；Synthesia：**500 积分/月**，素材列最多 3 条短片 | 商用和下载限制、到账规则；Manus 每日刷新不是在旧余额上再加 300 |
+| 每月 API／网关 | IBM watsonx.ai Lite：**30 万 Token/月**；Clean APIs：**50 万 Token/月**，聊天模型共池；Scaleway：免费档 **100 万 Token**，用完后可能按量计费；cheapllm.shop：每小时 **25,000 输入 + 5,000 输出 Token** | 账户或组织池、Scaleway 的额度周期及超额设置；cheapllm.shop 是小时额度，不按月直接累加 |
+| 每月／长期客户端 | CCode Free：**10 美元/月**共享额度；Kiro Free：**50 Credits/月**；Google Antigravity CLI：**0 美元档**，模型和限额看套餐 | 不是通用 API 余额；核对请求扣减倍率与模型资格 |
+| 新人／一次性 | 华为云码道：新用户 **300 积分**，素材列至 **2026-12-30**；LandingAI：**1,000 文档识别积分**；Hanzo AI：**5 美元模型用量**，另有余额门槛；Runware：企业邮箱新用户 **2 美元**；Rev AI：约 **5 小时语音转写**；千问办公：首次激活桌面端并完成任务获 **30 天基础版**，素材另列 **500 积分** | 是否无需绑卡、到账有效期、是否要求自付余额或完成新手任务 |
+| 限时包／公测 | 硅基流动 `Xing4.1-Preview`；Qoder 国内版及国际版的 MiniMax M4；Opper Bienenelfe 1.1；fal HappyWan **2 段、480p**；千问创作首次生成 HappyWan **1 段**；TRAE 国内版 Kuka-T（素材列 **2026-12-17 中午**）；腾讯云混元生 3D 新人 **100 或 500 积分**（素材列至 **2026-12-31**） | Qoder 两版本分别核对，超额可能扣积分；硅基流动、Opper 到期可能恢复收费；其余以活动页为准 |
+| 指定免费模型 | TokenRouter、Fortytwo（DeepSeek V4.1 Flash 1017）；BlockRun、Nous Portal（按实时免费目录）；面壁 MiniCPM-V 4.7、模思 MOSS-VL、小红书 dots3-note Preview、小米 MiMo V2.5 TTS、云知声 U2-Decision、ScaleDown 四款专用模型、哔哩哔哩 Index-Translate、ImageFree 的 Z-Image-Turbo | 仅列线索，不承诺免费量或模型数；核对模型 ID、适用账户、用途、限速及超额处理 |
+| 尚不计入可领额度 | 阶跃星辰 Step Plan：素材称将关闭新增免费体验；火山方舟协作奖励：合格调用次日返包，并非每日无条件赠额；Devin CLI SWE-2.1：素材只写「今天截止」 | 公告生效日及是否已停领；返包当前适用模型与数据授权；不把旧倒计时当有效期限 |
+
+## 怎么折算、怎么核实
+
+**折算：主表留原值，参考估算不与实发额度相加。**
+
+- **原生 Token：**只能按同一活动实际可用的刷新窗口算理论上限。七牛云免充值档 **1 亿/日**，如果北京时间 **2026-12-09** 当天可用、当天额度未用且之后每天都用满，到 12 月 31 日共 **23 个日额度，理论上限 23 亿**。这不是一次到账或固定首月额度。同账号多把 Key 共用；ZCode 则是两款模型分别有上限，5 天合计最多 4,000 万，但额度不能互换，也不能用于通用 API。
+- **货币券：**只有知道抵扣范围、模型、官方单价和输入输出比例，才算购买力。若输入 80%、输出 20%，且每百万输入 / 输出分别为 1 元 / 3 元，16 元券约可抵 `16 ÷ (0.8 × 1 + 0.2 × 3) = 11.43` 百万 Token。**单价是假设，不是硅基流动的报价**；实际还需分开计缓存、阶梯价、请求费等。外币券优先用同币种单价，不需要先换人民币。
+- **积分、Neurons、请求数：**有官方扣减表时按具体模型和任务估算。例如每次扣 5 积分，500 积分约够 100 次，不代表 100 次任意模型调用。没有官方换算表或代表性实测，就只保留原单位；图片、音乐、视频和 GPU 时长不换成文本 Token。
+- **合计：**同账号共享池只计一次；一次性赠额、每日／每月刷新、试用及付费附赠分开。月度参考若按 30 天，应明示假设，且只计发放期与活动期重叠的天数。未公布的模型限额和限时免费调用不标成「无限」。
+
+**核实：看条款、看到账，再看实际扣费。**
+
+1. **官方规则核实：**找官方活动页、价格表和配额文档，记录核对日期及对应条款。确认准确模型 ID、地区、资格、额度单位、共享池、刷新时区、领取截止、到账有效期，以及用完是停用、扣积分还是自动付费。公开页只承诺宣传额度、不显示库存时，不标为「可领到账」。
+2. **账户实测：**符合资格的账号登录控制台或客户端，核对券面、到账余额及到期日；领券与核销分别确认。仅在已确认不会产生意外费用时，用指定模型发一条小请求，比对用量和扣减。记录日期、账户类型及脱敏证据；单账号结果不外推。本文本轮未做账户实测。
+3. **待复核：**只有转载、旧截图、相互冲突的规则或无法打开的页面，就记录缺项和材料日期；多家转载同一公告不算独立验证。相对日期和模型数量不当成长期承诺。
 
 ## 参与维护
 
@@ -335,8 +375,8 @@
 
 维护规则：
 
-- 资料入口：[AI 热点免费福利](https://aihot.news/free-tokens)、[TokenMost](https://tokenmost.com/)。本轮按 **2026-11-22** 提供的两份活动清单整理；「来源日期」指资料记录日期，不代表已逐条复核官网。仅有活动摘要的条目，请以官方规则及本人账户为准。
+- 资料入口：[AI 热点免费福利](https://aihot.news/free-tokens)、[TokenMost](https://tokenmost.com/)。本轮依据 **2026-12-09** 提供的活动资料更新；旧条目保留原记录日期。「来源日期」是资料日期，只有明确标注官方查阅的内容才代表本轮查到公开条款。仅有摘要的条目以官方规则与本人账户为准。
 - 来源查阅日期与官方核实日期分开记录，个人实测单独注明。
-- 保留原始额度单位、模型范围与使用限制，不估算 Token 总量或折现。
+- 主表保留原始额度单位、模型范围与使用限制；情景估算须单列，附公式、假设、价格或实测来源，不计入实发总量。
 - 日期写成 `YYYY-MM-DD`；活动结束、模型下架或权益变更时标记失效。
 - 不在 Issue、PR 或截图中公开 API Key、手机号、身份证等敏感信息。
