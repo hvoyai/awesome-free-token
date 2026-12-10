@@ -103,7 +103,7 @@ GLM-4.7-Flash、GLM-4.6V-Flash 永久免费, 和国内版一致, 就是经常会
 ## [LongCat](https://longcat.chat)
 美团的,  手机号注册后, 实名送 1000 万 Token 的一次性资源包.
 
-符合美团一贯的小气风格. 凑活一下吧.
+符合美团一贯的风格. 凑活一下吧.
 
 
 ## [ModelScope](https://modelscope.cn)
