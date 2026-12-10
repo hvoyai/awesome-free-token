@@ -13,7 +13,7 @@
 
 所以, 我们把市面上还不错送token的厂商, 总结在这个文档里. 大家可以去注册使用. 
 
-虽然每个厂商送不多, 但是如果配合这个开源的[FreeLLMAPI软件](https://github.com/tashfeenahmed/freellmapi/releases)使用, 让这个软件进行轮转, 可以组一个很大的token池子, 再接入一些简单的使用场景, 做做简单的文字编辑, 也可以算得上不错了. 
+虽然每个厂商送不多, 但是如果配合这个开源的[FreeLLMAPI软件](https://www.hvoyai.com/__ai-tools/redirect/2078?view=category&position=topn)使用, 让这个软件进行轮转, 可以组一个很大的token池子, 再接入一些简单的使用场景, 做做简单的文字编辑, 也可以算得上不错了. 
 
 
 ## [CloudFlare](https://dash.cloudflare.com)
